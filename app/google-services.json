@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "173921905415",
+    "project_id": "pzyakovenkoks2224124",
+    "storage_bucket": "pzyakovenkoks2224124.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173921905415:android:95b9d0cda29ade2729f3a2",
+        "android_client_info": {
+          "package_name": "com.example.pzyakovenkoks2224124"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIORFryVpNMXAOf7TMkGEOgz7G_jON8lw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173921905415:android:cbf794562ae5b67329f3a2",
+        "android_client_info": {
+          "package_name": "com.example.pzyakovenkoks2224128"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIORFryVpNMXAOf7TMkGEOgz7G_jON8lw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
